@@ -170,6 +170,15 @@
 
   .newsletter-form {
     flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .newsletter-form input,
+  .newsletter-form button {
+    flex: none;
+    width: 100%;
+    height: 46px;
   }
 
   .footer-bottom {
