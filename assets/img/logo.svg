@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 44" width="210" height="44" role="img" aria-label="Stark Tech">
+  <defs>
+    <linearGradient id="st-grad-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2500f9"/>
+      <stop offset="100%" stop-color="#5b3df5"/>
+    </linearGradient>
+  </defs>
+  <!-- Geometric hexagon mark -->
+  <rect x="2" y="4" width="36" height="36" rx="10" fill="url(#st-grad-light)"/>
+  <path d="M23.5 11L13.5 23.2H20.2L16.5 33L26.5 20.8H19.8L23.5 11Z" fill="#ffffff"/>
+  <circle cx="31" cy="11" r="3" fill="#fcae61"/>
+  <!-- Brand wordmark -->
+  <text x="48" y="30" font-family="Poppins, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.5">
+    <tspan fill="#2500f9">Stark</tspan><tspan fill="#242f51">Tech</tspan>
+  </text>
+</svg>
